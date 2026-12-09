@@ -125,9 +125,10 @@ main {
 }
 
 
-.description {
+.description, .recipeIngredient {
     display: none;
 }
+
 
 /* Footer */
 
@@ -174,12 +175,11 @@ footer {
         font-size: 2.5rem;
     }
 
-    .description {
+    .description,.recipeIngredient {
         display: block;
         max-width: 45ch;
-
-
     }
+
 
     footer {
         display: flex;
