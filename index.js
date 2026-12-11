@@ -1,3 +1,6 @@
+// All recipes are stored in the recipes.js file. This file contains an array of recipe objects, each with properties such as name, description, tags, //
+// image, and recipeIngredient. The index.js file imports this array and provides functionality to display a random recipe on page load, filter recipes 
+// based on user input, and render the filtered recipes in the HTML.
 import { recipes } from './recipes.js';
 
 function random(num) {
@@ -7,7 +10,7 @@ function random(num) {
     function getRandomRecipe() {
             return recipes[random(recipes.length)];
         }
-
+// Rating 
         function ratingTemplate(rating) {
                 let stars = "";
                 let fullStars = Math.round(rating);
@@ -18,7 +21,7 @@ function random(num) {
 
                     return stars;
                 }
-
+// It is used to generate the HTML structure for a single recipe card, including the recipe's image, name, description, ingredients, and tags. The function takes a recipe object as an argument and returns a string of HTML that represents the recipe card.
                 function recipeTemplate(recipe) {
                         let tags = "";
 
@@ -37,9 +40,9 @@ function random(num) {
                             <p class="description">
                                 ${recipe.description}
                             </p>
-                        <p class="recipeIngredient">
+                            <p class="recipeIngredient">
                             ${recipe.recipeIngredient.map(ingredient => `<li>${ingredient}</li>`).join('')}
-                        </p>
+                            </p>
                         </div>
                     </article>
                     `;
@@ -54,7 +57,9 @@ function random(num) {
                             container.innerHTML += recipeTemplate(recipe);
                     });
                 }
-
+// The filter system where is used to filter the recipes based on the user's search query. The filterRecipes function takes a query string as an argument, 
+//converts it to lowercase, and filters the recipes array based on whether the recipe's name, description, or tags include the query string. The filtered 
+// recipes are then sorted alphabetically by name and rendered in the HTML using the renderRecipes function.
                 function filterRecipes(query) {
                         query = query.toLowerCase();
 
@@ -78,7 +83,9 @@ function random(num) {
 
                     renderRecipes(filteredRecipes);
                 }
-
+// On page load, a random recipe is displayed by calling the getRandomRecipe function and passing the result to the renderRecipes function. The search //
+// form is also set up to listen for the submit event, preventing the default form submission behavior and calling the filterRecipes function with the 
+// user's search query.
                 renderRecipes([getRandomRecipe()]);
 
                 const searchForm = document.querySelector(".search");
