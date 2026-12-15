@@ -5,7 +5,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '15 Min',
 		datePublished: '2025-12-08',
-		tags: ['Lemon', 'Chicken', 'Butter', 'Garlic'],
+		tags: ['Lemon', 'Chicken', 'Butter', 'Garlic', 'Dinner', 'Lunch'],
 		description: 'I made this lemon garlic chicken for dinner when all I had was chicken breasts and a lemon — it was so quick to make, flavorful, and delicious that I make it regularly now!',
 		image: './images/lemon-garlic-chicken.webp',
 		recipeIngredient: [
@@ -34,7 +34,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '20 Min',
 		datePublished: '2026-07-22',
-		tags: ['White Cheddar', 'Macaroni', 'Bacon', 'Chives', 'Parmesan cheese'],
+		tags: ['White Cheddar', 'Macaroni', 'Bacon', 'Chives', 'Parmesan cheese','Dinner', 'Lunch'],
 		description: 'If you can make boxed macaroni and cheese, you can make this one-pan, scratch-made white Cheddar mac and cheese recipe! The bacon, chives, and crispy bread crumb topping add great flavor and texture.',
 		image: './images/one-pan-white-cheddar-mac-and-cheese.webp',
 		recipeIngredient: [
@@ -69,7 +69,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '20 Min',
 		datePublished: '2025-12-22',
-		tags: ['Corn chips', 'Ground beef', 'Taco seasoning', 'Cheddar cheese', 'Salsa'],
+		tags: ['Corn chips', 'Ground beef', 'Taco seasoning', 'Cheddar cheese', 'Salsa', 'Sour cream', 'Lettuce', 'Tomatoes', 'Dinner', 'Lunch'],
 		description: 'I love these walking taco bags, and my family loves them too! I had this recipe at the Covered Bridge Festival in Indiana. The chip bag serves as a shell for the tacos.',
 		image: './images/taco-in-a-bag.webp',
 		recipeIngredient: [
@@ -101,7 +101,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '20 Min',
 		datePublished: '2026-12-03',
-		tags: ['Ground beef', 'Chili beans', 'French dressing', 'Taco seasoning', 'Tortilla chips', 'Iceberg lettuce', 'Cheddar cheese', 'Tomatoes', 'Salsa', 'Sour cream'],
+		tags: ['Ground beef', 'Chili beans', 'French dressing', 'Taco seasoning', 'Tortilla chips', 'Iceberg lettuce', 'Cheddar cheese', 'Tomatoes', 'Salsa', 'Sour cream', 'Dinner', 'Lunch'],
 		description: 'This taco salad is made with taco-seasoned ground beef, chili beans, and tomatoes combined with cheese and crunchy tortilla chips for a tasty twist on regular taco salad. The children have fun preparing all the extras before we mix it all together. Serve on lettuce and top with salsa and sour cream.',
 		image: './images/taco-salad.webp',
 		recipeIngredient: [
@@ -133,7 +133,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '10 Min',
 		datePublished: '2026-12-07',
-		tags: ['All-purpose flour', 'Baking soda', 'Baking powder', 'Butter', 'White sugar', 'Egg', 'Vanilla extract'],
+		tags: ['All-purpose flour', 'Baking soda', 'Baking powder', 'Butter', 'White sugar', 'Egg', 'Vanilla extract', 'Dessert'],
 		description: 'These easy no-roll sugar cookies use simple pantry ingredients and require no chilling. They are delicious plain or with mixed-in candies. My friend tops them with chocolate mints, and they taste great!',
 		image: './images/easy-sugar-cookies.webp',
 		recipeIngredient: [
@@ -165,7 +165,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '10 Min',
 		datePublished: '2026-02-12',
-		tags: ['White sugar', 'Creamy peanut butter', 'Egg', 'Milk chocolate candy kisses'],
+		tags: ['White sugar', 'Creamy peanut butter', 'Egg', 'Milk chocolate candy kisses', 'Dessert'],
 		description: 'This peanut butter kiss cookies recipe has a chocolate Hershey Kiss to make peanut butter blossoms for a classic holiday treat.',
 		image: './images/peanut-butter-kiss-cookies.webp',
 		recipeIngredient: [
@@ -194,7 +194,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '10 Min',
 		datePublished: '2018-12-05',
-		tags: ['Unsalted butter', 'Granulated sugar', 'Cream of tartar', 'Baking soda', 'All-purpose flour', 'Cinnamon'],
+		tags: ['Unsalted butter', 'Granulated sugar', 'Cream of tartar', 'Baking soda', 'All-purpose flour', 'Cinnamon', 'Dessert'],
 		description: 'Soft and chewy snickerdoodle cookies rolled twice in a cinnamon-sugar mixture with a signature tangy flavor from cream of tartar. No chilling is required, and they bake up in about 10 minutes.',
 		image: './images/snickerdoodles.webp',
 		recipeIngredient: [
@@ -228,7 +228,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '35 Min',
 		datePublished: '2026-12-03',
-		tags: ['Eggs', 'White sugar', 'Butter', 'Vanilla extract', 'Anise extract', 'All-purpose flour', 'Baking powder', 'Vegetable oil'],
+		tags: ['Eggs', 'White sugar', 'Butter', 'Vanilla extract', 'Anise extract', 'All-purpose flour', 'Baking powder', 'Vegetable oil', 'Dessert'],
 		description: 'An easy pizzelle recipe for making beautiful Italian cookies on a pizzelle iron. You can flavor the cookie batter with vanilla or anise. These wafer cookies are light and crispy, and they keep well in an airtight tin. Powdered sugar adds an elegant touch to this holiday favorite.',
 		image: './images/pizzelles.webp',
 		recipeIngredient: [
@@ -258,7 +258,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '2 Hrs',
 		datePublished: '2026-06-08',
-		tags: ['Baby back ribs', 'Liquid smoke', 'BBQ rub seasoning', 'Garlic powder', 'Butter'],
+		tags: ['Baby back ribs', 'Liquid smoke', 'BBQ rub seasoning', 'Garlic powder', 'Butter', 'Dinner', 'Lunch'],
 		description: 'These oven-baked baby back ribs are coated in BBQ rub, garlic, butter, and liquid smoke for rich, smoky flavor without a grill. Wrapped in foil and baked until fall-apart tender, they\'re perfect for an easy barbecue dinner.',
 		image: './images/oven-baked-baby-back-ribs.webp',
 		recipeIngredient: [
@@ -319,7 +319,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '35 Min',
 		datePublished: '2026-06-15',
-		tags: ['Cold water', 'Balsamic vinegar', 'Salt', 'Bay leaf', 'Dried thyme', 'Dried oregano', 'Dried rosemary', 'Garlic', 'Olive oil', 'Black pepper', 'Red pepper flakes', 'Chicken wings', 'Bread crumbs', 'Parmigiano-Reggiano cheese'],
+		tags: ['Cold water', 'Balsamic vinegar', 'Salt', 'Bay leaf', 'Dried thyme', 'Dried oregano', 'Dried rosemary', 'Garlic', 'Olive oil', 'Black pepper', 'Red pepper flakes', 'Chicken wings', 'Bread crumbs', 'Parmigiano-Reggiano cheese','Lunch'],
 		description: 'These baked garlic Parmesan wings are super crispy because the chicken is cooked in a flavorful liquid before baking, which helps season them and produce a texture in the oven that your guests will swear came straight out of a deep fryer.',
 		image: './images/garlic-and-parmesan-chicken-wings.webp',
 		recipeIngredient: [
@@ -361,8 +361,8 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '45 Min',
 		datePublished: '2026-12-09',
-		tags: ['Pork tenderloin', 'Garlic powder', 'Salt', 'Ground black pepper', 'BBQ sauce'],
-		description: 'This grilled pork tenderloin is cooked over indirect heat and basted with BBQ sauce. It’s always tender, juicy, and flavorful — my family loves it when I cook pork this way!',
+		tags: ['Pork tenderloin', 'Garlic powder', 'Salt', 'Ground black pepper', 'BBQ sauce', 'Dinner', 'Lunch'],
+		description: 'This grilled pork tenderloin is cooked over indirect heat and basted with BBQ sauce. Its always tender, juicy, and flavorful — my family loves it when I cook pork this way!',
 		image: './images/grilled-pork-tenderloin.webp',
 		recipeIngredient: [
 			'2 (1-pound) pork tenderloins',
@@ -390,7 +390,7 @@ export const recipes = [
 	isBasedOn: '',
 	cookTime: '20 Min',
 	datePublished: '2026-08-06',
-	tags: ['Unsalted butter', 'Light brown sugar', 'Granulated sugar', 'Baking soda', 'All-purpose flour', 'Semisweet chocolate chips'],
+	tags: ['Unsalted butter', 'Light brown sugar', 'Granulated sugar', 'Baking soda', 'All-purpose flour', 'Semisweet chocolate chips', 'Dessert'],
 	description: 'A popular soft and chewy chocolate chip cookie recipe using plenty of room-temperature unsalted butter, twice as much light brown sugar as granulated sugar, and baking soda for a tender center and golden edges.',
 	image: './images/soft-and-chewy-chocolate-chip-cookies.webp',
 	recipeIngredient: [
