@@ -189,42 +189,38 @@ export const recipes = [
 	},
 	{
 		author: 'Allrecipes',
-		url: 'https://www.allrecipes.com/recipe/10687/mrs-siggs-snickerdoodles/',
+		author: 'Modern Honey',
+		url: 'https://www.modernhoney.com/the-best-snickerdoodle-cookie-recipe/',
 		isBasedOn: '',
 		cookTime: '10 Min',
-		datePublished: '2026-12-06',
-		tags: ['White sugar', 'Butter', 'Shortening', 'Eggs', 'Vanilla extract', 'All-purpose flour', 'Cream of tartar', 'Baking soda', 'Salt', 'Ground cinnamon'],
-		description: 'Try this snickerdoodle recipe for soft and chewy cinnamon-sugar cookies that everyone will enjoy. With crispy edges, chewy centers, and a deliciously spiced sugar coating, these cookies are a crowd please for sure.',
-		image: './images/mrs-siggs-snickerdoodles.webp',
+		datePublished: '2018-12-05',
+		tags: ['Unsalted butter', 'Granulated sugar', 'Cream of tartar', 'Baking soda', 'All-purpose flour', 'Cinnamon'],
+		description: 'Soft and chewy snickerdoodle cookies rolled twice in a cinnamon-sugar mixture with a signature tangy flavor from cream of tartar. No chilling is required, and they bake up in about 10 minutes.',
+		image: './images/snickerdoodles.webp',
 		recipeIngredient: [
-			'1 ½ cups white sugar',
-			'½ cup butter, softened',
-			'½ cup shortening',
+			'1 cup unsalted butter, softened (if using salted butter, reduce salt by 1/4 teaspoon)',
+			'1 1/2 cups granulated sugar',
 			'2 large eggs',
 			'2 teaspoons vanilla extract',
-			'2 ¾ cups all-purpose flour',
-			'2 teaspoons cream of tartar',
-			'1 teaspoon baking soda',
-			'¼ teaspoon salt',
-			'2 tablespoons white sugar',
-			'2 teaspoons ground cinnamon'
+			'2 3/4 cups all-purpose flour',
+			'1 1/2 teaspoons cream of tartar (for less tang, use 1 teaspoon)',
+			'1/2 teaspoon baking soda',
+			'3/4 teaspoon salt',
+			'1/4 cup granulated sugar (for cinnamon-sugar coating)',
+			'1 1/2 tablespoons cinnamon (for cinnamon-sugar coating)'
 		],
-		name: "Mrs. Sigg's Snickerdoodles",
-		prepTime: '20 Min',
+		name: 'The Best Snickerdoodle Cookie Recipe',
+		prepTime: '15 Min',
 		recipeInstructions: [
-			'Gather all ingredients.',
-			'Preheat the oven to 400 degrees F (200 degrees C).',
-			'Make cookies: Beat sugar, butter, shortening, eggs, and vanilla in a large bowl until smooth and creamy.',
-			'Whisk flour, cream of tartar, baking soda, and salt together in a separate bowl. Gradually mix dry ingredients mixture into the wet ingredients just until combined.',
-			'Shape dough into walnut-sized balls.',
-			'Make cinnamon-sugar: Combine sugar and cinnamon in a small bowl or zip-top plastic bag.',
-			'Place dough balls in cinnamon-sugar and roll or shake until coated. Place 2 inches apart on ungreased baking sheets.',
-			'Bake in the preheated oven until set but not too hard, 8 to 10 minutes, switching racks halfway through.',
-			'Remove from the oven and immediately transfer to wire racks to cool.',
-			'Enjoy!'
+			'Preheat oven to 350 degrees F and line a baking sheet with parchment paper.',
+			'In a large mixing bowl, cream butter and sugar for 4-5 minutes until light and fluffy. Scrape the sides of the bowl and add the eggs and vanilla. Cream for 1-2 minutes longer.',
+			'Stir in flour, cream of tartar, baking soda, and salt, just until combined.',
+			'In a small bowl, stir together sugar and cinnamon.',
+			'If time allows, wrap the dough and let refrigerate for 20-30 minutes. Roll into small balls until round and smooth. Drop into the cinnamon-sugar mixture and coat well. Using a spoon, coat for a second time, ensuring the cookie balls are completely covered. To make flatter snickerdoodles, press down in the center of the ball before placing in the oven.',
+			'Place on a parchment paper-lined baking sheet. Bake for 9-11 minutes. Let cool for several minutes on baking sheet before removing from the pan.'
 		],
-		recipeYield: '48 servings',
-		rating: 4.7
+		recipeYield: '24 servings',
+		rating: 4.98
 	},
 	{
 		author: 'Allrecipes',
@@ -388,7 +384,40 @@ export const recipes = [
 		recipeYield: '8 servings',
 		rating: 4.7
 	},
-
-
-
+	{
+	author: 'Martha Stewart',
+	url: 'https://www.marthastewart.com/344840/soft-and-chewy-chocolate-chip-cookies',
+	isBasedOn: '',
+	cookTime: '20 Min',
+	datePublished: '2026-08-06',
+	tags: ['Unsalted butter', 'Light brown sugar', 'Granulated sugar', 'Baking soda', 'All-purpose flour', 'Semisweet chocolate chips'],
+	description: 'A popular soft and chewy chocolate chip cookie recipe using plenty of room-temperature unsalted butter, twice as much light brown sugar as granulated sugar, and baking soda for a tender center and golden edges.',
+	image: './images/soft-and-chewy-chocolate-chip-cookies.webp',
+	recipeIngredient: [
+		'2 1/4 cups all-purpose flour',
+		'1/2 teaspoon baking soda',
+		'2 sticks (1 cup) unsalted butter, room temperature',
+		'1/2 cup granulated sugar',
+		'1 cup packed light brown sugar',
+		'1 teaspoon kosher salt',
+		'2 teaspoons pure vanilla extract',
+		'2 large eggs',
+		'12 ounces (2 cups) semisweet chocolate chips'
+	],
+	name: 'Soft and Chewy Chocolate Chip Cookies',
+	prepTime: '20 Min',
+	recipeInstructions: [
+		'Preheat oven to 350 degrees F with racks in the upper and lower third positions. Line baking sheets with parchment paper.',
+		'In a small bowl, whisk together flour and baking soda; set aside.',
+		'In the bowl of a stand mixer fitted with the paddle attachment, beat butter and both sugars on medium speed until light and fluffy, about 3 minutes.',
+		'Add salt, vanilla, and eggs; mix to combine. Reduce speed to low.',
+		'Gradually add flour mixture, mixing until just combined.',
+		'Stir in chocolate chips.',
+		'Using a tablespoon measure or a small ice-cream scoop, drop heaping portions of dough about 2 inches apart onto prepared baking sheets.',
+		'Bake until cookies are golden around the edges, but still soft in the center, 8 to 10 minutes. Remove from oven and let cool on baking sheet 1 to 2 minutes.',
+		'Transfer cookies to a wire rack and let cool completely.'
+	],
+	recipeYield: '36 cookies',
+	rating: 4
+}
 ]
