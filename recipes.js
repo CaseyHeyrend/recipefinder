@@ -319,7 +319,7 @@ export const recipes = [
 		isBasedOn: '',
 		cookTime: '35 Min',
 		datePublished: '2026-06-15',
-		tags: ['Cold water', 'Balsamic vinegar', 'Salt', 'Bay leaf', 'Dried thyme', 'Dried oregano', 'Dried rosemary', 'Garlic', 'Olive oil', 'Black pepper', 'Red pepper flakes', 'Chicken wings', 'Bread crumbs', 'Parmigiano-Reggiano cheese','Lunch'],
+		tags: ['Cold water', 'Balsamic vinegar', 'Salt', 'Bay leaf', 'Dried thyme', 'Dried oregano', 'Dried rosemary', 'Garlic', 'Olive oil', 'Black pepper', 'Red pepper flakes', 'Chicken wings', 'Bread crumbs', 'Parmigiano-Reggiano cheese','Dinner', 'Lunch'],
 		description: 'These baked garlic Parmesan wings are super crispy because the chicken is cooked in a flavorful liquid before baking, which helps season them and produce a texture in the oven that your guests will swear came straight out of a deep fryer.',
 		image: './images/garlic-and-parmesan-chicken-wings.webp',
 		recipeIngredient: [
