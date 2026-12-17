@@ -72,7 +72,7 @@ function random(num) {
 
                     renderRecipes(filteredRecipes);
                 }
-                // On page load, a random recipe is displayed by calling the getRandomRecipe function and passing the result to the renderRecipes function. The search //
+                // On page load, a random recipe is displayed by calling the getRandomRecipe function and passing the result to the renderRecipes function. The search
                 // form is also set up to listen for the submit event, preventing the default form submission behavior and calling the filterRecipes function with the
                 // user's search query.
                 renderRecipes([getRandomRecipe()]);
