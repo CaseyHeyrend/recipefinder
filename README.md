@@ -5,7 +5,7 @@ Recipe Finder is a website built with HTML, CSS, and JavaScript that allows user
 The purpose of this project was to improve my JavaScript skills by creating an interactive website. I wanted to practice using functions, arrays, array methods, DOM manipulation, event listeners, and JavaScript modules. I also wanted to learn how to organize recipe information in a separate JavaScript file and dynamically display it on a webpage.
 
 
-[Software Demo Video]()
+[Software Demo Video](https://youtu.be/GjLfXRh0hrw)
 
 # Development Environment
 
