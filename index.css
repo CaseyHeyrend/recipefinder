@@ -151,15 +151,6 @@ footer {
     gap: 0.25rem;
 }
 
-.social {
-    display: flex;
-    gap: 1rem;
-
-}
-
-.social img {
-    width: 40px;
-}
 
 /* Desktop */
 
@@ -217,14 +208,6 @@ footer {
         padding: 0 1rem;
         margin-bottom: 1rem;
 
-    }
-
-    .social {
-        flex-direction: row;
-        justify-content: flex-end;
-        align-items: center;
-        margin-left: auto;
-        gap: 0.2rem;
     }
 
 }
