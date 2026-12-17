@@ -10,17 +10,6 @@ function random(num) {
     function getRandomRecipe() {
             return recipes[random(recipes.length)];
         }
-        // Rating
-        function ratingTemplate(rating) {
-                let stars = "";
-                let fullStars = Math.round(rating);
-
-                for (let i = 1; i <= 5; i++) {
-                        stars += i <= fullStars ? "⭐" : "☆";
-                    }
-
-                    return stars;
-                }
                 // It is used to generate the HTML structure for a single recipe card, including the recipe's image, name, description, ingredients, and tags. The function takes a recipe object as an argument and returns a string of HTML that represents the recipe card.
                 function recipeTemplate(recipe) {
                         let tags = "";
